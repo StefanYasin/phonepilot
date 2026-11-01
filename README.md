@@ -275,3 +275,12 @@ that library no longer builds against core 3.3.12.
 MIT licensed. See [LICENSE](LICENSE).
 
 Built by Stefan Yasin at https://stefanyasin.github.io/
+
+
+## Operations
+
+- **Validation before execution:** YAML workflow templates are validated before anything runs. Malformed steps are refused, not attempted.
+- **Human approval points:** the physical button and template stops mean publish actions wait for a yes.
+- **A record of the fleet:** the CLI keeps a SQLite device registry of every board it talks to.
+- **Test coverage:** 102 tests, including end to end runs against a local HTTP server that speaks the firmware API.
+- **Honest bring-up status:** the ESP32 sketch compiles clean for core 3.3.12 but has not been flashed on physical hardware yet. First flash is bring-up, not production.
