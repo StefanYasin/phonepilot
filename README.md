@@ -1,5 +1,9 @@
 # PhonePilot
 
+[![CI](https://github.com/StefanYasin/phonepilot/actions/workflows/ci.yml/badge.svg)](https://github.com/StefanYasin/phonepilot/actions/workflows/ci.yml)
+[![License](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
+[![Python 3.10+](https://img.shields.io/badge/python-3.10+-blue.svg)](pyproject.toml)
+
 An ESP32 board, an iPhone, and workflow files you can read before they run.
 
 PhonePilot is a local control plane for iPhone automation. The board is a
